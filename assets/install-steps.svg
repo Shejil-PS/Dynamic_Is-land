@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="400" viewBox="0 0 1400 400" role="img" aria-labelledby="t d">
+  <title id="t">Install in four steps</title>
+  <desc id="d">Four steps: download the zip, extract the folder, run Dynamic Island.exe, then tick Start with Windows in the tray.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#10141b"/>
+      <stop offset="1" stop-color="#090b0f"/>
+    </linearGradient>
+    <radialGradient id="blob" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#0f766e" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#0f766e" stop-opacity="0"/>
+    </radialGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#6b7280"/>
+    </marker>
+    <style>
+      .h { font-family: "Segoe UI", system-ui, sans-serif; font-size: 26px; font-weight: 600; fill: #e8ecf6; }
+      .hs { font-family: "Segoe UI", system-ui, sans-serif; font-size: 14px; fill: #8b93a7; }
+      .n { font-family: "Segoe UI", system-ui, sans-serif; font-size: 16px; font-weight: 600; fill: #c7d2fe; }
+      .t { font-family: "Segoe UI", system-ui, sans-serif; font-size: 16.5px; font-weight: 600; fill: #eef1f7; }
+      .b { font-family: "Segoe UI Variable Text", "Segoe UI", system-ui, sans-serif; font-size: 13.5px; fill: #9aa3b2; }
+    </style>
+  </defs>
+
+  <rect width="1400" height="400" fill="url(#bg)"/>
+  <ellipse cx="1180" cy="40" rx="420" ry="220" fill="url(#blob)"/>
+
+  <text class="h" x="60" y="52">Install in four steps</text>
+  <text class="hs" x="60" y="80">No installer, no admin rights, no runtime to set up.</text>
+
+  <g>
+    <rect x="60" y="120" width="290" height="210" rx="16" fill="#141821" stroke="rgba(255,255,255,0.07)"/>
+    <circle cx="96" cy="156" r="16" fill="rgba(99,102,241,0.18)" stroke="rgba(165,180,252,0.4)"/>
+    <text class="n" x="91" y="162">1</text>
+    <text class="t" x="126" y="162">Download</text>
+    <text class="b" x="84" y="204">Get Dynamic-Island-0.1.0-win-x64.zip</text>
+    <text class="b" x="84" y="226">(139 MB) from the GitHub release.</text>
+    <text class="b" x="84" y="248">Verify it against SHA256SUMS.txt.</text>
+  </g>
+
+  <g>
+    <rect x="390" y="120" width="290" height="210" rx="16" fill="#141821" stroke="rgba(255,255,255,0.07)"/>
+    <circle cx="426" cy="156" r="16" fill="rgba(99,102,241,0.18)" stroke="rgba(165,180,252,0.4)"/>
+    <text class="n" x="421" y="162">2</text>
+    <text class="t" x="456" y="162">Extract</text>
+    <text class="b" x="414" y="204">Right-click the zip, then Extract All.</text>
+    <text class="b" x="414" y="226">Keep the whole "Dynamic Island" folder</text>
+    <text class="b" x="414" y="248">together - the app needs all of it.</text>
+  </g>
+
+  <g>
+    <rect x="720" y="120" width="290" height="210" rx="16" fill="#141821" stroke="rgba(255,255,255,0.07)"/>
+    <circle cx="756" cy="156" r="16" fill="rgba(99,102,241,0.18)" stroke="rgba(165,180,252,0.4)"/>
+    <text class="n" x="751" y="162">3</text>
+    <text class="t" x="786" y="162">Run</text>
+    <text class="b" x="744" y="204">Double-click "Dynamic Island.exe".</text>
+    <text class="b" x="744" y="226">The pill appears at the top of the</text>
+    <text class="b" x="744" y="248">screen; an icon appears in the tray.</text>
+  </g>
+
+  <g>
+    <rect x="1050" y="120" width="290" height="210" rx="16" fill="#141821" stroke="rgba(255,255,255,0.07)"/>
+    <circle cx="1086" cy="156" r="16" fill="rgba(99,102,241,0.18)" stroke="rgba(165,180,252,0.4)"/>
+    <text class="n" x="1081" y="162">4</text>
+    <text class="t" x="1116" y="162">Start with Windows</text>
+    <text class="b" x="1074" y="204">Tray icon -> Start with Windows.</text>
+    <text class="b" x="1074" y="226">Tick it once and the island opens</text>
+    <text class="b" x="1074" y="248">every time you sign in.</text>
+  </g>
+
+  <path d="M 352 225 H 382" stroke="#6b7280" stroke-width="1.6" fill="none" marker-end="url(#arrow)"/>
+  <path d="M 682 225 H 712" stroke="#6b7280" stroke-width="1.6" fill="none" marker-end="url(#arrow)"/>
+  <path d="M 1012 225 H 1042" stroke="#6b7280" stroke-width="1.6" fill="none" marker-end="url(#arrow)"/>
+
+  <text class="b" x="60" y="366">Unsigned build: if Windows shows a SmartScreen or Device Guard warning, choose "More info -> Run anyway" or allow the app in Windows Security.</text>
+</svg>

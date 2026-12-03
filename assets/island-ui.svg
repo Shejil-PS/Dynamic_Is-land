@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="600" viewBox="0 0 1320 600" role="img" aria-labelledby="t d">
+  <title id="t">Dynamic Island UI: the resting pill and the expanded card</title>
+  <desc id="d">Two states of the island on a dark desktop: a 176 by 30 pill resting on the screen edge, and the 440 by 236 expanded card with Apps, Media, Clip and Alerts tabs.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#11151d"/>
+      <stop offset="0.55" stop-color="#0b0e13"/>
+      <stop offset="1" stop-color="#0a0c10"/>
+    </linearGradient>
+    <radialGradient id="blob1" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#4338ca" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#4338ca" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="blob2" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#0f766e" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#0f766e" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="card" cx="0.5" cy="0" r="1.15">
+      <stop offset="0" stop-color="#1b1b20"/>
+      <stop offset="0.62" stop-color="#0a0a0c"/>
+      <stop offset="1" stop-color="#000000"/>
+    </radialGradient>
+    <linearGradient id="pill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#17171a"/>
+      <stop offset="1" stop-color="#050506"/>
+    </linearGradient>
+    <linearGradient id="eq" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7dd3fc"/>
+      <stop offset="1" stop-color="#22c55e"/>
+    </linearGradient>
+    <linearGradient id="i1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4b5563"/>
+      <stop offset="1" stop-color="#18181b"/>
+    </linearGradient>
+    <linearGradient id="i2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0ea5e9"/>
+      <stop offset="1" stop-color="#1e40af"/>
+    </linearGradient>
+    <linearGradient id="i3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f97316"/>
+      <stop offset="1" stop-color="#b91c1c"/>
+    </linearGradient>
+    <linearGradient id="i4" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#22c55e"/>
+      <stop offset="1" stop-color="#15803d"/>
+    </linearGradient>
+    <clipPath id="cardClip">
+      <rect x="0" y="0" width="440" height="236" rx="26"/>
+    </clipPath>
+    <filter id="soft" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+    <style>
+      .lbl { font-family: "Segoe UI", system-ui, sans-serif; font-size: 11px; font-weight: 600; letter-spacing: 1.4px; fill: #8b93a7; }
+      .cap { font-family: "Segoe UI", system-ui, sans-serif; font-size: 15px; fill: #97a0b1; }
+      .h { font-family: "Segoe UI", system-ui, sans-serif; font-size: 22px; font-weight: 600; fill: #dfe6f5; }
+      .hs { font-family: "Segoe UI", system-ui, sans-serif; font-size: 13px; fill: #8b93a7; }
+      .ui { font-family: "Segoe UI Variable Text", "Segoe UI", system-ui, sans-serif; }
+    </style>
+  </defs>
+
+  <rect width="1320" height="600" fill="url(#bg)"/>
+  <ellipse cx="180" cy="520" rx="420" ry="260" fill="url(#blob1)"/>
+  <ellipse cx="1180" cy="80" rx="380" ry="230" fill="url(#blob2)"/>
+
+  <text class="h" x="60" y="44">Dynamic Island for Windows</text>
+  <text class="hs" x="60" y="68">Hover the pill to expand, or click it to pin it open.</text>
+
+  <text class="lbl" x="330" y="112" text-anchor="middle">RESTING PILL — 176 × 30</text>
+  <g transform="translate(211.2,130) scale(1.35)">
+    <rect x="0" y="0" width="176" height="30" fill="#000" opacity="0.5" filter="url(#soft)"/>
+    <path d="M0 0 H176 V14 A16 16 0 0 1 160 30 H16 A16 16 0 0 1 0 14 Z" fill="url(#pill)" stroke="rgba(255,255,255,0.07)"/>
+    <circle cx="74" cy="15" r="3.5" fill="#0a0a0c" stroke="rgba(255,255,255,0.14)"/>
+    <rect x="84" y="16.2" width="2.5" height="4.8" rx="1.2" fill="url(#eq)"/>
+    <rect x="87" y="10.8" width="2.5" height="10.2" rx="1.2" fill="url(#eq)"/>
+    <rect x="90" y="14.4" width="2.5" height="6.6" rx="1.2" fill="url(#eq)"/>
+    <rect x="93" y="12" width="2.5" height="9" rx="1.2" fill="url(#eq)"/>
+  </g>
+  <text class="cap" x="330" y="212" text-anchor="middle">Everyone sees the pill: it stays on top of other windows.</text>
+  <text class="cap" x="330" y="236" text-anchor="middle">Click it to pin it open; the equalizer shows when media plays.</text>
+
+  <text class="lbl" x="990" y="112" text-anchor="middle">EXPANDED — 440 × 236</text>
+  <g transform="translate(693,130) scale(1.35)">
+    <rect x="0" y="0" width="440" height="236" fill="#000" opacity="0.55" filter="url(#soft)"/>
+    <rect x="0" y="0" width="440" height="236" rx="26" fill="url(#card)" stroke="rgba(255,255,255,0.08)"/>
+    <g class="ui">
+      <rect x="10" y="9" width="212" height="28" rx="10" fill="rgba(255,255,255,0.045)"/>
+      <rect x="12" y="11" width="62" height="24" rx="8" fill="rgba(255,255,255,0.09)"/>
+      <text x="22" y="23.5" font-size="11.5" font-weight="500" fill="#ffffff" dominant-baseline="middle">Apps</text>
+      <rect x="54" y="16.5" width="15" height="14" rx="4.5" fill="rgba(255,255,255,0.12)"/>
+      <text x="61.5" y="23.8" font-size="9.5" fill="#d4d4d8" text-anchor="middle">4</text>
+      <text x="80" y="23.5" font-size="11.5" font-weight="500" fill="#a1a1aa" dominant-baseline="middle">Media</text>
+      <circle cx="118" cy="23.5" r="5" fill="rgba(34,197,94,0.15)"/>
+      <circle cx="118" cy="23.5" r="2.5" fill="#22c55e"/>
+      <text x="132" y="23.5" font-size="11.5" font-weight="500" fill="#a1a1aa" dominant-baseline="middle">Clip</text>
+      <rect x="158" y="16.5" width="18" height="14" rx="4.5" fill="rgba(255,255,255,0.12)"/>
+      <text x="167" y="23.8" font-size="9.5" fill="#d4d4d8" text-anchor="middle">25</text>
+      <text x="182" y="23.5" font-size="11.5" font-weight="500" fill="#a1a1aa" dominant-baseline="middle">Alerts</text>
+      <g transform="translate(412,17) scale(0.5)">
+        <path d="M9 3h6l-1 6 4 4v2h-5v6h-2v-6H6v-2l4-4-1-6z" fill="#a5b4fc" stroke="#a5b4fc" stroke-width="1.6" stroke-linejoin="round"/>
+      </g>
+    </g>
+    <g class="ui" clip-path="url(#cardClip)">
+      <rect x="8" y="81" width="424" height="40" rx="10" fill="rgba(255,255,255,0.065)"/>
+      <g>
+        <rect x="16" y="46" width="26" height="26" rx="7" fill="url(#i1)"/>
+        <text x="29" y="60.5" font-size="12" font-weight="600" fill="#e4e4e7" text-anchor="middle">C</text>
+        <text x="51" y="55" font-size="12" fill="#f4f4f5">Visual Studio Code — README.md</text>
+        <text x="51" y="68.5" font-size="10.5" fill="#8b8b93">Code</text>
+        <rect x="382" y="51.5" width="42" height="15" rx="5" fill="rgba(34,197,94,0.12)" stroke="rgba(34,197,94,0.22)"/>
+        <text x="403" y="59.5" font-size="9.5" fill="#86efac" text-anchor="middle">In front</text>
+      </g>
+      <g>
+        <rect x="16" y="88" width="26" height="26" rx="7" fill="url(#i2)"/>
+        <text x="29" y="102.5" font-size="12" font-weight="600" fill="#e4e4e7" text-anchor="middle">E</text>
+        <text x="51" y="97" font-size="12" fill="#f4f4f5">File Explorer</text>
+        <text x="51" y="110.5" font-size="10.5" fill="#8b8b93">Explorer</text>
+      </g>
+      <g>
+        <rect x="16" y="130" width="26" height="26" rx="7" fill="url(#i3)"/>
+        <text x="29" y="144.5" font-size="12" font-weight="600" fill="#e4e4e7" text-anchor="middle">G</text>
+        <text x="51" y="139" font-size="12" fill="#f4f4f5">GitHub — dynamic-island</text>
+        <text x="51" y="152.5" font-size="10.5" fill="#8b8b93">Google Chrome</text>
+      </g>
+      <g>
+        <rect x="16" y="172" width="26" height="26" rx="7" fill="url(#i4)"/>
+        <text x="29" y="186.5" font-size="12" font-weight="600" fill="#e4e4e7" text-anchor="middle">W</text>
+        <text x="51" y="181" font-size="12" fill="#f4f4f5">WhatsApp</text>
+        <text x="51" y="194.5" font-size="10.5" fill="#8b8b93">WhatsApp</text>
+      </g>
+      <g>
+        <rect x="16" y="214" width="26" height="26" rx="7" fill="url(#i1)" opacity="0.85"/>
+        <text x="29" y="228.5" font-size="12" font-weight="600" fill="#e4e4e7" text-anchor="middle">S</text>
+        <text x="51" y="223" font-size="12" fill="#f4f4f5" opacity="0.85">Spotify</text>
+        <text x="51" y="236.5" font-size="10.5" fill="#8b8b93">Spotify</text>
+      </g>
+    </g>
+  </g>
+  <text class="cap" x="990" y="486" text-anchor="middle">Apps lists open windows — click a row to bring that window forward.</text>
+  <text class="cap" x="990" y="510" text-anchor="middle">Clip holds the last 25 things you copied — click one to copy it back.</text>
+  <text class="cap" x="990" y="534" text-anchor="middle">Media follows whatever is playing; Alerts shows notifications sent to the API.</text>
+  <text class="cap" x="990" y="558" text-anchor="middle">Scroll over the card to switch tabs. The pin keeps it open.</text>
+</svg>

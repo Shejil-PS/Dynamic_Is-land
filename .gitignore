@@ -1,0 +1,12 @@
+# Release assets (the .zip) are uploaded to GitHub Releases, never committed.
+# GitHub rejects any file over 100 MB, and this zip is ~139 MB.
+*.zip
+
+# Screen recordings and other local captures
+*.webm
+*.mp4
+
+# OS clutter
+.DS_Store
+Thumbs.db
+desktop.ini
