@@ -218,7 +218,8 @@ cannot reach it.
   refuse it outright.
 - **No installer**, no auto-update and no uninstaller — it is a folder you extract and run.
 - **Single instance:** launching it twice just shows the existing island.
-- **Primary display** only; the island is positioned at the top centre of the chosen display.
+- **One display at a time:** the island sits at the top centre of the chosen display, and
+  the tray's **Show on** switches between the primary display and following the cursor.
 - Window titles, media metadata and clipboard contents are read locally and never sent
   anywhere — the app makes no outbound network requests.
 - Media detection depends on the Windows media session, and the app-name mapping covers the
