@@ -4,6 +4,10 @@ A lightweight, always-on-top desktop companion for Windows. It appears as a comp
 
 The application is portable, keeps most data on your computer, and does not require a traditional installer.
 
+
+
+![Dynamic Island for Windows — resting pill and expanded interface](assets/ui-island.png)
+
 > **Important — release build vs. current source:** The published `v0.1.0` ZIP contains the original four-tab release (Apps, Media, Clip, Alerts) and its local API. The newer Desk, Widgets, Games, Agents, and Shelf features are present in the repository source. To use the complete current feature set, run the project from source as described in [Development setup](#development-setup).
 
 ---
@@ -89,6 +93,8 @@ The release ZIP and the source repository are not equivalent. The release is a c
 ---
 
 ## Install the portable release
+
+![Install Dynamic Island in four steps](assets/ui-install-steps.png)
 
 ### 1. Download
 
