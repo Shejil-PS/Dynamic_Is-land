@@ -19,16 +19,42 @@ runtime to set up, no source code in this download — just a portable app.
 
 | File | Purpose |
 | --- | --- |
-| `Dynamic-Island-0.1.0-win-x64.zip` | The portable app. 139 MB zipped, about 310 MB extracted. This is the release asset to upload/download. |
+| `Dynamic-Island-0.1.0-win-x64.zip` | The portable app. 139 MB zipped, about 310 MB extracted. It is a **release asset**, not a committed file — see [Uploading this folder to GitHub](#uploading-this-folder-to-github). |
 | `SHA256SUMS.txt` | Checksum for the zip, so the download can be verified. |
 | `README.md` | This guide. |
 | `RELEASE-BODY.md` | Release notes ready to paste into GitHub, once the images are uploaded (see `UPLOAD-IMAGES.md`). |
 | `UPLOAD-IMAGES.md` | How to make the illustrations show up in a GitHub release body. |
 | `assets/*.svg` | The illustrations used in this guide (crisp vector versions). |
 | `assets/ui-*.png` | The same illustrations as PNG, for uploading into a release body. |
+| `.gitignore` | Keeps the zip and local captures out of git, so the repository stays uploadable. |
 
 There is **no source code** in the zip: it contains the compiled application, its assets,
 and the Electron runtime it runs on. Nothing needs Node.js, npm or a compiler.
+
+## Uploading this folder to GitHub
+
+This folder is the whole repository: a download page, its illustrations and
+checksums. The **zip lives on the Releases page, not in the repository**. GitHub
+rejects any committed file over 100 MB, and the zip is 139 MB, so it is listed in
+`.gitignore` and attached to a release instead (a release accepts assets up to
+2 GB). The repository itself is about 700 KB, so pushing it is quick.
+
+1. Push the repository:
+
+```bat
+git push -u origin main
+```
+
+2. On GitHub, open **Releases → Draft a new release**, use tag `v0.1.0`, and
+   attach **both** `Dynamic-Island-0.1.0-win-x64.zip` and `SHA256SUMS.txt`
+   (drag them in, or **Attach binaries**). Do not commit them.
+3. Paste `RELEASE-BODY.md` into the description and make the three
+   illustrations render — follow `UPLOAD-IMAGES.md` (drag the PNGs in).
+4. Preview, then publish the release.
+
+For a later version, build a new zip, drag it onto the new release, and update
+`SHA256SUMS.txt`. The `.gitignore` keeps every `*.zip` out of git, so only the
+small files ever enter the repository.
 
 ## Requirements
 
